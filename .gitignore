@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.pyc
+input/*
+!input/.gitkeep
+output/*
+!output/.gitkeep
+assets/music/*
+!assets/music/.gitkeep
+assets/logos/*
+!assets/logos/.gitkeep
+*.log
+.DS_Store
+
+# YouTube OAuth secrets/tokens
+client_secrets.json
+youtube_token.json
+*_token.json
